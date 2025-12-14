@@ -1,0 +1,16 @@
+{
+  "namespace": "com.energy.avro",
+  "type": "record",
+  "name": "SmartMeterReading",
+  "fields": [
+    {"name": "reading_id", "type": "string"},
+    {"name": "meter_id", "type": "string"},
+    {"name": "household_id", "type": "long"},
+    {"name": "consumption_kwh", "type": "double"},
+    {"name": "voltage", "type": "double"},
+    {"name": "device_status", "type": ["null","string"], "default": null},
+    {"name": "timestamp", "type": "long"},
+    {"name": "producer_ts", "type": "long"},
+    {"name": "trace_id", "type": ["null","string"], "default": null}
+  ]
+}
